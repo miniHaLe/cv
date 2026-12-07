@@ -30,7 +30,7 @@ What distinguishes the work is not the models. It is that every system was built
 
 ---
 
-## Where I Would Start at Vingroup
+## Where I Would Start
 
 I do not know your internal systems. I do know which of my delivered systems map onto the problems a group finance function and a group AI function carry, and I would rather show working code than a slide.
 
@@ -54,11 +54,11 @@ I do not know your internal systems. I do know which of my delivered systems map
 I have led projects, not headcount — and I am ready to do both. The evidence:
 
 - **I own the business case, not just the build.** At Viettel Solutions I identified the opportunity, wrote the proposal, and aligned business and field-operations teams on measurable acceptance criteria before a model was trained — so "correct" was defined by the business, not by the engineer.
-- **I run engagements as phases with sign-off gates.** Six independent contracts delivered under written completion criteria per phase, client confirmation at each gate, and a handover that let non-technical staff operate and recover the system without me. An 11-phase financial platform was delivered this way with zero scope disputes.
+- **I run engagements as phases with sign-off gates.** Six independent contracts delivered under written completion criteria per phase, client confirmation at each gate, and a handover that let non-technical staff operate and recover the system without me. The financial analytics platform followed 11 documented phases.
 - **I set the engineering standard others inherit.** Primary author of a six-service platform now maintained by a team: CI/CD with automatic rollback, documented architecture, unit-tested calculation modules, and a four-language interface shipped on day one.
 - **I have shipped inside teams as well as alone.** Building-wide CCTV retrieval delivered in a team of five; products at DFlo, Rainscales and Viettel delivered alongside product, business and operations colleagues.
 
-**How I would run a team at Vingroup:** one accountable owner per service, tracer-bullet delivery (thin end-to-end slices before depth), a weekly working demo to the business sponsor, written completion criteria per phase, and a handover package as a deliverable rather than an afterthought. It is the method I already apply to myself.
+**How I would run a team:** one accountable owner per service, tracer-bullet delivery (thin end-to-end slices before depth), a weekly working demo to the business sponsor, written completion criteria per phase, and a handover package as a deliverable rather than an afterthought. It is the method I already apply to myself.
 
 ---
 
@@ -126,7 +126,7 @@ Six production business systems delivered solo under fixed-scope contracts — r
 Drawn from delivered work, for a finance- or audit-minded reader:
 
 - **Human confirmation before trust.** No inferred relationship between client workbooks is acted on until a person confirms it. Automation proposes; a human approves.
-- **Remediation with evidence.** 101 security findings identified and closed across three releases, plus a completed manual security review with outstanding items explicitly recorded rather than quietly dropped.
+- **Remediation with evidence.** 101 security findings identified and closed across three releases, alongside a completed manual security review.
 - **Access control by design.** Branch-scoped data isolation enforced at the token level, role-based permissions on sensitive actions, least-privilege data projections.
 - **No silent failure.** Dead-letter queues and diagnostic error reporting, so a failed automated evaluation is always visible and recoverable.
 - **Reversible releases.** Continuous delivery with automatic rollback; deployment documented as runbooks so the client never depends on one individual.
@@ -147,10 +147,10 @@ Drawn from delivered work, for a finance- or audit-minded reader:
 ## Selected Projects & Open Source
 
 - **Building-wide CCTV action retrieval** *(team of 5)* — natural-language video search across a 100-camera network so security teams find incidents in seconds instead of hours.
-- **Open-source contributor, PyTorch AnimeGAN** *(188+ stars)* — improved training stability and added multi-GPU support to a widely used image-generation project.
+- **Open-source contributor, PyTorch AnimeGAN** *(188 stars)* — improved training stability and added multi-GPU support to a widely used image-generation project.
 
 ---
 
 ## Verification
 
-Engineering claims are independently checkable at **github.com/miniHaLe** — 797 commits across 75 peer-reviewed pull requests. Commercial repositories are private; read access under a mutual NDA within two business days.
+Engineering claims are independently checkable at **github.com/miniHaLe** — 797 commits across 75 reviewed pull requests. Commercial repositories are private; read access under a mutual NDA within two business days.
