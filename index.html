@@ -200,7 +200,7 @@ document.documentElement.classList.add('js');
    doubled root font would clip them silently rather than reflow them. Those
    scale with the viewport and with page zoom, which is what they are for. */
 body{
-  background:var(--ground); color:var(--bone);
+  margin:0; background:var(--ground); color:var(--bone);
   font-family:"Source Serif 4",Georgia,serif; font-size:1.09375rem; line-height:1.6;
   font-optical-sizing:auto; -webkit-font-smoothing:antialiased; overflow-x:hidden;
   position:relative;
@@ -695,6 +695,9 @@ h2 .hl{color:var(--accent)}
   border:1px solid var(--line-strong); border-radius:999px; padding:0 12px;
   min-height:32px; cursor:pointer; transition:color .2s ease, border-color .2s ease}
 .close .links .copy:hover,.close .links .copy.done{color:var(--accent); border-color:var(--accent)}
+@media (max-width:980px){
+  .close .links .copy{min-height:44px}
+}
 .close .links a{text-decoration:none; border-bottom:1px solid var(--line-strong);
   padding-bottom:4px; transition:color .2s ease, border-color .2s ease}
 .close .links a:hover{color:var(--accent); border-color:var(--accent)}

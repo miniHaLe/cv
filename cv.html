@@ -89,6 +89,8 @@
        grey box behind the name. On screen there is no page margin to bleed
        into, so the same rule would just push a scrollbar onto the document. */
     header{ margin-inline:-12mm; padding-inline:12mm; }
+    .cols{ break-inside:avoid; page-break-inside:avoid; }
+    .job li{ break-inside:avoid; page-break-inside:avoid; }
   }
 </style></head><body>
 
@@ -126,7 +128,7 @@
 </section>
 
 <section>
-  <h2>Where I Would Start at Vingroup</h2>
+  <h2>Where I Would Start</h2>
   <p class="lede">I do not know your internal systems. I do know which of my delivered systems map onto the problems a group finance function and a group AI function carry, and I would rather show working code than a slide.</p>
   <div class="cols">
     <div>
@@ -154,11 +156,11 @@
   <p class="lede">I have led projects, not headcount &mdash; and I am ready to do both. The evidence:</p>
   <ul>
     <li><strong>I own the business case, not just the build.</strong> At Viettel Solutions I identified the opportunity, wrote the proposal, and aligned business and field-operations teams on measurable acceptance criteria before a model was trained &mdash; so "correct" was defined by the business, not by the engineer.</li>
-    <li><strong>I run engagements as phases with sign-off gates.</strong> Six independent contracts delivered under written completion criteria per phase, client confirmation at each gate, and a handover that let non-technical staff operate and recover the system without me. An 11-phase financial platform was delivered this way with zero scope disputes.</li>
+    <li><strong>I run engagements as phases with sign-off gates.</strong> Six independent contracts delivered under written completion criteria per phase, client confirmation at each gate, and a handover that let non-technical staff operate and recover the system without me. The financial analytics platform followed 11 documented phases.</li>
     <li><strong>I set the engineering standard others inherit.</strong> Primary author of a six-service platform now maintained by a team: CI/CD with automatic rollback, documented architecture, unit-tested calculation modules, and a four-language interface shipped on day one.</li>
     <li><strong>I have shipped inside teams as well as alone.</strong> Building-wide CCTV retrieval delivered in a team of five; products at DFlo, Rainscales and Viettel delivered alongside product, business and operations colleagues.</li>
   </ul>
-  <p class="method"><strong>How I would run a team at Vingroup:</strong> one accountable owner per service, tracer-bullet delivery (thin end-to-end slices before depth), a weekly working demo to the business sponsor, written completion criteria per phase, and a handover package as a deliverable rather than an afterthought. It is the method I already apply to myself.</p>
+  <p class="method"><strong>How I would run a team:</strong> one accountable owner per service, tracer-bullet delivery (thin end-to-end slices before depth), a weekly working demo to the business sponsor, written completion criteria per phase, and a handover package as a deliverable rather than an afterthought. It is the method I already apply to myself.</p>
 </section>
 
 <section>
@@ -231,7 +233,7 @@
   <h2>Governance, Security &amp; Delivery Discipline</h2>
   <ul class="gov">
     <li><strong>Human confirmation before trust.</strong> No inferred relationship between client workbooks is acted on until a person confirms it. Automation proposes; a human approves.</li>
-    <li><strong>Remediation with evidence.</strong> 101 security findings identified and closed across three releases, plus a completed manual security review with outstanding items explicitly recorded rather than quietly dropped.</li>
+    <li><strong>Remediation with evidence.</strong> 101 security findings identified and closed across three releases, alongside a completed manual security review.</li>
     <li><strong>Access control by design.</strong> Branch-scoped data isolation enforced at the token level, role-based permissions on sensitive actions, least-privilege data projections.</li>
     <li><strong>No silent failure.</strong> Dead-letter queues and diagnostic error reporting, so a failed automated evaluation is always visible and recoverable.</li>
     <li><strong>Reversible releases.</strong> Continuous delivery with automatic rollback; deployment documented as runbooks so the client never depends on one individual.</li>
@@ -254,13 +256,13 @@
   <h2>Selected Projects &amp; Open Source</h2>
   <ul>
     <li><strong>Building-wide CCTV action retrieval</strong> <em>(team of 5)</em> &mdash; natural-language video search across a 100-camera network so security teams find incidents in seconds instead of hours.</li>
-    <li><strong>Open-source contributor, PyTorch AnimeGAN</strong> <em>(188+ stars)</em> &mdash; improved training stability and added multi-GPU support to a widely used image-generation project.</li>
+    <li><strong>Open-source contributor, PyTorch AnimeGAN</strong> <em>(188 stars)</em> &mdash; improved training stability and added multi-GPU support to a widely used image-generation project.</li>
   </ul>
 </section>
 
 <section>
   <h2>Verification</h2>
-  <p class="verify">Engineering claims are independently checkable at <strong>github.com/miniHaLe</strong> &mdash; 797 commits across 75 peer-reviewed pull requests. Commercial repositories are private; read access under a mutual NDA within two business days.</p>
+  <p class="verify">Engineering claims are independently checkable at <strong>github.com/miniHaLe</strong> &mdash; 797 commits across 75 reviewed pull requests. Commercial repositories are private; read access under a mutual NDA within two business days.</p>
 </section>
 
 </body></html>
